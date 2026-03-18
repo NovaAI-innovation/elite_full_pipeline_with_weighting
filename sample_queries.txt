@@ -1,0 +1,5 @@
+site:docs.python.org argparse tutorial
+site:requests.readthedocs.io quickstart
+site:matplotlib.org pyplot tutorial
+site:reportlab-docs-inofficial.readthedocs.io reportlab tables
+site:beautiful-soup-4.readthedocs.io beautiful soup

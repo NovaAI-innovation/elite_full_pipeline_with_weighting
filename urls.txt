@@ -1,0 +1,2 @@
+https://docs.python.org/3/library/argparse.html
+https://requests.readthedocs.io/en/latest/user/quickstart/

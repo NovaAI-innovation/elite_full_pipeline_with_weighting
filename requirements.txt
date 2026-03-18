@@ -1,0 +1,5 @@
+reportlab
+pillow
+matplotlib
+requests
+openai
